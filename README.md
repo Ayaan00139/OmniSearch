@@ -28,4 +28,3 @@ OmniSearch uses a OpenAI's CLIP (`clip-ViT-B-32`) multimodal transformer model, 
 ### Future Scope
 
 For future iterations, accuracy can be further scaled by upgrading the 512 dimensional model `clip-ViT-B-32` to the 768 dimensional `clip-ViT-L-14` model or even the 1024 dimensional `open_clip` model . Additionally, integrating Meta's FAISS library which uses HNSW graph indexing would enable sub-millisecond searches over millions of files.
-# OmniSearch
