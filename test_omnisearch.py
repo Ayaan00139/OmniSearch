@@ -24,7 +24,7 @@ class FakeModel:
 @pytest.fixture
 def engine():
     s = Search()
-    s._model = FakeModel()
+    s._model = FakeModel()  # type: ignore[assignment]
     return s
 
 
