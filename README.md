@@ -1,5 +1,13 @@
 # OmniSearch 🔍
 #### Video Demo: https://youtu.be/PzIvOunsz-k
+
+---
+
+
+https://github.com/user-attachments/assets/6258f5ec-dc2d-45d9-8685-859d90a6e3ce
+
+
+---
 #### Description:
 
 OmniSearch is a local, file search engine built in Python. Unlike traditional file search tools that rely on exact filename matches, it indexes and searches files based on their content. Users can provide one or multiple directory paths to be indexed, and OmniSearch creates a vector of anything using a **CLIP** model of **OPENAI** of everything inside including images, multi-page PDFs, source code, text files, and zip archives.
